@@ -1,10 +1,7 @@
-## # Welcome to the CSE327_Group4_ student_management_system wiki!
+Welcome to the CSE327_Group4_ student_management_system wiki!
 
 
-
-
-
-# # # # # ## Student_Management_System
+Student_Management_System
 
 Prepared by:
 Jeaul Haque bayzed-2013826042
