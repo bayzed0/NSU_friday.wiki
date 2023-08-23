@@ -302,6 +302,7 @@ Ensuring the security and data protection of Student Management System is critic
 
 
 ### User Interface and Responsiveness:
+
 • The user interface should be intuitively designed, prioritizing user-friendliness for users of all levels of expertise.
 • The app should exhibit responsive behaviour, adapting to various devices and screen sizes to accommodate a broad user base.
 
