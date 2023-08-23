@@ -230,13 +230,13 @@ The system will be web-based, accessible through modern web browsers on desktop 
 
 
 ### 1. User Authentication
-###   •	Requirement: There are 3 roles in this project. All 3 roles have to log in with his/her Email with the password. As a new user, he/she has to sign up with his/her Email and password.
+        **•Requirement:** There are 3 roles in this project. All 3 roles have to log in with his/her Email with the password. As a new user, he/she has to sign up with his/her Email and password.
 ###   •	Confirmation:
       o	Users can log in using their existing credentials or register for a new account.
       o	Successful login or registration grants access to the software’s features.
 
 ### 2. Home Page Access
-###  •	Requirement: Upon authentication, the software should take users to the home page.
+     **•	Requirement**: Upon authentication, the software should take users to the home page.
 ###  •	Confirmation:
      o	After signing up, users will see the login page and their user have to give his/her email and password to log in. If the password is correct, he/she directed to the home page where they can begin their journey.
       o	If the Email or password is incorrect, there will be show a message “Email and password are incorrect!”. And he/she can’t log in. 
