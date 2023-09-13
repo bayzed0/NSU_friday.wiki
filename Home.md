@@ -1,1 +1,1 @@
-Welcome to the NSU_friday wiki!
+Welcome to the NSU_rds wiki!
