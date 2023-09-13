@@ -241,6 +241,7 @@ The system will be web-based, accessible through modern web browsers on desktop 
       •	User Roles: The system will have three primary user roles: HoD, students, and staff. Additional roles or exceptions are not considered in this scope.
       •	Maintenance: Routine maintenance and updates will be conducted to ensure the system's smooth operation and to address any bugs or security vulnerabilities.
 
+## Chapter 3
 
 ## 3.1 Functional Requirements
 
