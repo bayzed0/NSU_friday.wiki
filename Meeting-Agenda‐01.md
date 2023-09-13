@@ -11,7 +11,7 @@ Location: Google Meet
 And then we discuss about various things all are given below
 
 
-#Tools management:
+# Tools management:
 First we discuss learning some relevant tools for our software engineering project.
 1.Slack.
 2.Trello.
@@ -19,8 +19,13 @@ First we discuss learning some relevant tools for our software engineering proje
 
 # General Discussion:
 
-1.One member will create a Trello board and add members.
-2.We will need a workspace in slack. One member will create slack and invite others to join.
-3.For this project, a GitHub account is required. A team member will start a GitHub repository and invite the other team members to it.
-4.Assign one or two team members to the task of reviewing coding standards. They ought to develop at least two coding standards.
+
+1. One member will create a Trello board and add members.
+
+2. We will need a workspace in slack. One member will create slack and invite others to join.
+
+3. For this project, a github account is required. A team member will start a github repository and invite the other team members to it.
+
+4. Assign one or two team members to the task of reviewing coding standards. They ought to develop at least two coding standards.
+
 
