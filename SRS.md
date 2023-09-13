@@ -52,7 +52,7 @@ Staff:
 ## 1.3 Intend use
 The "Student Management System" is designed to cater to the needs of three distinct user groups: the Head of Department, students, and staff members. Each user group will have specific use cases and functionalities tailored to their roles and responsibilities within the educational institution.
 
-## Head of Department:
+Head of Department:
 
       •	Access to Overall Data: The Head of Department (HoD) can log into the system to 
        access a comprehensive overview of department-specific data. This includes 
@@ -81,7 +81,7 @@ Students:
       •	Viewing Grades: Students can view their grades for individual assignments and 
       overall courses, helping them stay informed about their academic performance.
       •	Communication: Students can communicate with teachers and fellow students through the system, asking questions, seeking clarification, or participating in class discussions.
-## Staff Members:
+Staff Members:
 
       •	Attendance Tracking: Staff members can use the system to take and record student attendance for their classes.
       •	Grading and Assessment: Teachers can enter grades, evaluate assignments, and maintain accurate records of student performance.
@@ -93,19 +93,19 @@ The "Student Management System" project serves as a centralized platform that ca
 
 ## 1.4 Product Scope
 
-### 1.  User Authentication and Authorization:
+1.  User Authentication and Authorization:
    - Implement secure user authentication and role-based access control to ensure that users can access only the features relevant to their roles.
 
-### 2.  Dashboard and Overview:
+2.  Dashboard and Overview:
    - Provide a dashboard for each user group that displays relevant information and quick access to essential functionalities.
 
-### 3.  Head of Department Module:
+3.  Head of Department Module:
    - Course Management: Allow the HoD to manage course offerings, assign teachers to courses, and update curriculum details.
    - Faculty Assignment: Enable the HoD to assign teachers to specific courses and monitor teaching assignments.
    - Student Performance Monitoring: Provide tools to analyze student performance data, including grades and attendance, to identify trends and areas for improvement.
    - Communication: Facilitate communication between the HoD, staff members, and students through announcements and messages.
 
-### 4.  Student Module:
+4.  Student Module:
    - Personal Information: Allow students to view and update their personal details, contact information, and profile picture.
    - Course Enrollment: Provide the ability to search for and enroll in courses, view available electives, and manage their course schedule.
    - Assignment Submission: Enable students to submit assignments digitally and receive notifications about submission deadlines.
@@ -134,16 +134,16 @@ The "Student Management System" project serves as a centralized platform that ca
 
 The "Student Management System" is a comprehensive digital solution designed to streamline and enhance the management of academic processes within educational institutions. Tailored to serve the needs of three primary user groups—Head of Department (HoD), students, and staff—the system provides an integrated platform for efficient administration, communication, and academic record keeping.
 
-### Objectives:
+Objectives:
 The primary objective of the "Student Management System" is to create a centralized and user-friendly environment that supports the unique requirements of each user group. By automating administrative tasks, improving communication, and enhancing data accuracy, the project aims to enhance the overall effectiveness and efficiency of educational institutions.
 
-### Features and Functionalities:
+Features and Functionalities:
 
 User Authentication and Role-based Access:
 Users log in with secure credentials and are granted role-specific access to the system's features.
 Administrators (HoD and staff) gain access to administrative tools, while students access their academic information.
 
-### Head of Department (HoD) Module:
+Head of Department (HoD) Module:
 
 Course Management: HoDs can oversee course offerings, assign instructors, and update curriculum details.
 
@@ -153,7 +153,7 @@ Performance Monitoring: Analyze student grades, attendance, and trends to make i
 
 Communication: Communicate with staff members and students through announcements and messages.
 
-### Student Module:
+Student Module:
 
 Personal Information: Students access their profiles, update details, and manage contact information.
 Course Enrollment: Enroll in courses, view electives, and manage their academic schedule.
@@ -161,22 +161,22 @@ Assignment Submission: Submit assignments digitally, receive notifications, and 
 Grades and Progress: Monitor grades for assignments and courses to track academic progress.
 Communication: Interact with teachers and peers, participate in discussions, and ask questions.
 
-### Staff Module:
+Staff Module:
 
       •	Attendance Tracking: Record student attendance, track absences, and maintain attendance records.
       •	Grading and Assessment: Enter grades, evaluate assignments, and manage grade records.
       •	Communication: Engage in announcements, messages, and notifications with other staff and students.
-•	Class Management: Manage class schedules, room assignments, and curriculum materials.
+      •	Class Management: Manage class schedules, room assignments, and curriculum materials.
       •	Reporting: Generate reports on attendance, grades, and student performance for analysis.
 
-### Common Features:
+Common Features:
 
       •	Secure Data Storage: Store sensitive student information, course details, and grades securely.
       •	Notifications: Provide notifications for announcements, assignments, and important dates.
       •	Search and Filters: Users can search for courses, students, and staff members using filters.
       •	User Profiles: Users can create and manage profiles, update information, and preferences.
 
-### Benefits:
+Benefits:
 
 The "Student Management System" offers numerous benefits, including:
 
@@ -192,7 +192,7 @@ The "Student Management System" addresses the unique needs of HoDs, students, an
 
  ## 2.2User Needs
 
-### Head of Department (HoD) User Needs:
+Head of Department (HoD) User Needs:
 
       •	Course Management: HoDs require a system that allows them to efficiently manage course offerings, assign instructors, and update curriculum details according to academic requirements.
      •	Performance Insights: HoDs need access to real-time performance data to monitor student grades, attendance, and overall progress within their department.
@@ -200,7 +200,7 @@ The "Student Management System" addresses the unique needs of HoDs, students, an
      •	Communication: HoDs need a platform to communicate important announcements, policies, and messages to staff members and students within their department.
      •	Data Analysis: Tools for analyzing student performance data help HoDs identify trends, areas for improvement, and make informed decisions.
 
-### Student User Needs:
+Student User Needs:
 
       •	Course Information: Students require access to detailed course information, schedules, and prerequisites to make informed decisions during course selection.
       •	Assignment Submission: They need a system where they can submit assignments digitally, view submission deadlines, and track their progress.
@@ -209,14 +209,14 @@ The "Student Management System" addresses the unique needs of HoDs, students, an
 
       •	Personal Information: Access to personal profiles to update contact details, view academic history, and manage preferences is essential.
 
-### Staff User Needs:
+Staff User Needs:
 
       •	Attendance Tracking: Staff members need a tool to efficiently record student attendance, manage absences, and maintain accurate attendance records.
       •	Grading and Assessment: They require a system to manage and evaluate assignments, enter grades, and provide feedback to students.
       •	Communication: A platform for communicating with other staff members, students, and the HoD through announcements, messages, and notifications is crucial.
       •	Class Management: Staff members need tools to manage class schedules, assign rooms, and organize course materials.
 
-### Common Needs: 
+Common Needs: 
 Personal Email and password to register as a HOD or Staff or Student.
 
 ## 2.3 Operating Environment
@@ -245,61 +245,61 @@ The system will be web-based, accessible through modern web browsers on desktop 
 ## 3.1 Functional Requirements
 
 
-### 1. User Authentication
-        **•Requirement:** There are 3 roles in this project. All 3 roles have to log in with his/her Email with the password. As a new user, he/she has to sign up with his/her Email and password.
-###   •	Confirmation:
+ 1. User Authentication
+      •Requirement:There are 3 roles in this project. All 3 roles have to log in with his/her Email with the password. As a new user, he/she has to sign up with his/her Email and password.
+      •	Confirmation:
       o	Users can log in using their existing credentials or register for a new account.
       o	Successful login or registration grants access to the software’s features.
 
-### 2. Home Page Access
-     **•	Requirement**: Upon authentication, the software should take users to the home page.
-###  •	Confirmation:
+ 2. Home Page Access
+     •Requirement: Upon authentication, the software should take users to the home page.
+     •Confirmation:
      o	After signing up, users will see the login page and their user have to give his/her email and password to log in. If the password is correct, he/she directed to the home page where they can begin their journey.
       o	If the Email or password is incorrect, there will be show a message “Email and password are incorrect!”. And he/she can’t log in. 
 
 
 ### 3.Dashboard
-###   •	Requirement: 
-**User as HOD:** After successful log in, HOD will see the dashboard. 
-**Confirmation:** 
- Here he/she can see the total number of students, staffs, courses, subjects. 
- In Students section, there will be 2 sections. One is “Add Student”, another is “View Student”. Here he or she can add students, and see total students. 
- In Staff section, there will be 2 sections. One is “Add Staff”, another is “View Staff”. Here he or she can add Staff, and see total staff. 
- In Course section, there will be 2 sections. One is “Add course”, another is “View course”. Here he or she can add course, and see total course.
- In Subjects section, there will be 2 sections. One is “Add Subjects”, another is “View Subjects”. Here he or she can add subjects, and see total subjects.
- In Session section, there will be 2 sections. One is “Add session”, another is “View session”. Here he or she can add session, and see total session.
- In View Attendance section, HOD can give attendance and also can see all attendance of both students and staffs. 
+•Requirement: 
+User as HOD:After successful log in, HOD will see the dashboard. 
+Confirmation: 
+*Here he/she can see the total number of students, staffs, courses, subjects. 
+*  In Students section, there will be 2 sections. One is “Add Student”, another is “View Student”. Here he or she can add students, and see total students. 
+*  In Staff section, there will be 2 sections. One is “Add Staff”, another is “View Staff”. Here he or she can add Staff, and see total staff. 
+* In Course section, there will be 2 sections. One is “Add course”, another is “View course”. Here he or she can add course, and see total course.
+* In Subjects section, there will be 2 sections. One is “Add Subjects”, another is “View Subjects”. Here he or she can add subjects, and see total subjects.
+* In Session section, there will be 2 sections. One is “Add session”, another is “View session”. Here he or she can add session, and see total session.
+* In View Attendance section, HOD can give attendance and also can see all attendance of both students and staffs. 
 
- In Staff Feedback section, HOD can see the feedback which will give by staffs. 
- Also in dashboard, HOD can log out from log out section. 
+* In Staff Feedback section, HOD can see the feedback which will give by staffs. 
+* Also in dashboard, HOD can log out from log out section. 
 
-**User as Staff:** After successful log in, Staff will see the dashboard.
-### Confirmation:
- In Take Attendance section, staff can take attendance from this section. 
- In View/Update Attendance section, staff can see the total attendance and also can update attendance.
- In Add result section, staff can add students result. 
- In Apply leave section, staff can apply to left his or her job. 
- In Feedback section, staff can give feedback to the HOD. 
- There will be a section called log out, from here, staff can log out. 
+User as Staff:After successful log in, Staff will see the dashboard.
+Confirmation:
+*  In Take Attendance section, staff can take attendance from this section. 
+* In View/Update Attendance section, staff can see the total attendance and also can update attendance.
+* In Add result section, staff can add students result. 
+* In Apply leave section, staff can apply to left his or her job. 
+*  In Feedback section, staff can give feedback to the HOD. 
+* There will be a section called log out, from here, staff can log out. 
 
-**User as Student:** After successful log in, Student will see the dashboard.
-**Confirmation: **
- **In Dashboard**, student will see the total number of students, departments. 
- Here will be some section, like subjects, accounts, holiday, departments, Events, library. 
- There will be an Authentication section. Here students can log in, register, forgot password to reset password. 
- There will be sports section, here students can see the cultural programs, or sports events news. 
- In hostel section, student can take hostel, rooms etc. 
- In transport section, students can see the transport route etc. 
+User as Student: After successful log in, Student will see the dashboard.
+Confirmation: 
+*  In Dashboard, student will see the total number of students, departments. 
+* Here will be some section, like subjects, accounts, holiday, departments, Events, library. 
+* There will be an Authentication section. Here students can log in, register, forgot password to reset password. 
+* There will be sports section, here students can see the cultural programs, or sports events news. 
+* In hostel section, student can take hostel, rooms etc. 
+* In transport section, students can see the transport route etc. 
 
 
 
 ## 3.2 Non-Functional Requirement
 
-### Performance and Scalability:
+Performance and Scalability:
 • The app should seamlessly handle a substantial number of concurrent users, ensuring a smooth student management system experience.
 • User interactions and page loading times should remain below 5-10 seconds, guaranteeing a responsive and efficient user experience.
 
-### Security And Data Protection
+Security And Data Protection
 Ensuring the security and data protection of Student Management System is critical to protecting sensitive student information, maintaining trust and complying with privacy regulations. Here is an outline of the key security and data protection measures that will be implemented:
 
 • User Authentication and Authorization: Implement strong authentication mechanisms such as username-password combinations or multi-factor authentication (MFA) to ensure that only authorized users can access the system.
@@ -317,7 +317,7 @@ Ensuring the security and data protection of Student Management System is critic
 • Privacy Policy and Compliance: Establish clear privacy policies that outline how student data will be collected, processed and used.
 
 
-### User Interface and Responsiveness:
+User Interface and Responsiveness:
 
 • The user interface should be intuitively designed, prioritizing user-friendliness for users of all levels of expertise.
 
