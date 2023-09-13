@@ -15,7 +15,7 @@ Prepared by:
 
 # 1. Introduction
 
-The name of our project is “Student Management System”. There are 3 roles in this project. 1.HOD. (Head of Department), 2. Student, and 3. Staff. HOD can add staffs, students, courses, subjects, seasons. And, also can see the attendances of students. HOD can accept or reject new student. Again, if any student gives any feedback, that can read the HOD. Staff can take attendance of students, can see attendance, can add result, can apply for new student. Also, can give feedback. Students can see their attendance, results, and can give feedback.
+The name of our project is “Student Management System”. There are 3 roles in this project. 1.HOD. (Head of Department), 2. Student, and 3. Staff. HOD can add staffs, students, courses, subjects, seasons. And, also can see the attendances of students. HOD can accept or reject new student. Again, if any student gives any feedback, that can read the HOD. Staff can take attendance of students, can see attendance, can add result, can apply for new student. Also, can give feedback. Students can see their attendance, results, and can give feedback. 
 
 ## 1.1 Purpose
 
@@ -54,16 +54,32 @@ The "Student Management System" is designed to cater to the needs of three disti
 
 ## Head of Department:
 
-      •	Access to Overall Data: The Head of Department (HoD) can log into the system to access a comprehensive overview of department-specific data. This includes enrollment statistics, course offerings, faculty assignments, and student performance trends.
-      •	Course Management: The HoD can manage course offerings, curriculum updates, and class schedules within their department. They can assign teachers to specific courses, monitor course enrollments, and make adjustments as needed.
-      •	Monitoring Performance: The HoD can monitor the academic performance of students within their department, reviewing grades, attendance, and overall progress. This information helps the HoD identify areas of improvement and recognize high-performing students.
-      •	Communication: The HoD can use the system to communicate with both staff members and students within their department. This may involve sharing important announcements, notifying students of events, or coordinating with faculty members.
+      •	Access to Overall Data: The Head of Department (HoD) can log into the system to 
+       access a comprehensive overview of department-specific data. This includes 
+       enrollment statistics, course offerings, faculty assignments, and student 
+       performance trends.
+      •	Course Management: The HoD can manage course offerings, curriculum updates, and 
+       class schedules within their department. They can assign teachers to specific 
+       courses, monitor course enrollments, and make adjustments as needed.
+      •	Monitoring Performance: The HoD can monitor the academic performance of students 
+        within their department, reviewing grades, attendance, and overall progress. 
+        This information helps the HoD identify areas of improvement and recognize high- 
+        performing students.
+      •	Communication: The HoD can use the system to communicate with both staff members 
+        and students within their department. This may involve sharing important 
+        announcements, notifying students of events, or coordinating with faculty 
+        members.
 Students:
 
-      •	Access to Personal Information: Students can log into the system to access their personal information, including class schedules, assignments, grades, and attendance records.
-      •	Course Enrollment: Students can use the system to enroll in courses, view available electives, and manage their academic schedule.
-      •	Assignment Submission: The system allows students to submit assignments digitally and track submission deadlines.
-      •	Viewing Grades: Students can view their grades for individual assignments and overall courses, helping them stay informed about their academic performance.
+      •	Access to Personal Information: Students can log into the system to access their 
+       personal information, including class schedules, assignments, grades, and 
+       attendance records.
+      •	Course Enrollment: Students can use the system to enroll in courses, view 
+       available electives, and manage their academic schedule.
+      •	Assignment Submission: The system allows students to submit assignments 
+      digitally and track submission deadlines.
+      •	Viewing Grades: Students can view their grades for individual assignments and 
+      overall courses, helping them stay informed about their academic performance.
       •	Communication: Students can communicate with teachers and fellow students through the system, asking questions, seeking clarification, or participating in class discussions.
 ## Staff Members:
 
