@@ -29,7 +29,7 @@ There are 3 roles in this project.
 * Student
 * Staff
 
-1.  HOD (Head of Department): 
+HOD (Head of Department): 
       •	There will be a dashboard of HOD. 
       •	Here HOD can see the total summery of his work. 
       •	He can see total number of students, staffs, courses, and subjects. 
@@ -38,11 +38,11 @@ There are 3 roles in this project.
       •	And, also can see the attendances of students. 
       •	HOD can accept or reject new student. 
       •	Again, if any student gives any feedback, that can read the HOD.
-2. Student: 
+Student: 
       •	Can see their attendance, 
       •	Can see results, and 
       •	Can give feedback
-3.Staff: 
+Staff: 
       •	Staff can take attendance of students.  
       •	Can view/update attendance. 
       •	Can add results.
