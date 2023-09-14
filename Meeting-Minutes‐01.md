@@ -7,10 +7,10 @@ Sifat Mahmud(SMH),
 Jeaul Haque Bayezid(JHZ), 
 Shadman Shakib Ayan(SHA), Tahnima Tabassum Tanha(TTT), Maisha Binta Murad(MBM).
 
-Start Time: 7:15 pm 
-End Time: 8:30 pm
+### Start Time: 7:15 pm 
+### End Time: 8:30 pm
 
-Decisions
+## Decisions
 
 * We selected python as our programming language
 * For our framework we selected Django
