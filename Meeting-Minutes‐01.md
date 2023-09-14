@@ -4,8 +4,8 @@ Date: 17-aug-2023
 Location: Google Meet
 ## Attendees:
 Sifat Mahmud(SMH), 
-Jeaul Haque Bayezid(JHZ), 
-Shadman Shakib Ayan(SHA), Tahnima Tabassum Tanha(TTT), Maisha Binta Murad(MBM).
+Jeaul Haque Bayezid(JHB), 
+Shadman Shakib Ayan(SSA), Tahnima Tabassum Tanha(TTT), Maisha Binta Murad(MBM).
 
 ### Start Time: 7:15 pm 
 ### End Time: 8:30 pm
