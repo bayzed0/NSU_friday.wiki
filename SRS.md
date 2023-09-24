@@ -249,19 +249,113 @@ The system will be web-based, accessible through modern web browsers on desktop 
 ## Chapter 3
 
 ## 3.1 Functional Requirements
+1.	As an administrator
+I want to log in to the system with my own email and password.
+So that, no one can enter into my account.
+Confirmation:
+•	Administrator needs to login with their email and password.
+•	If wrong password is entered a notification will be sent to the administrator.
+•	when the administrator clicks login the username and password will be verified by the database and then they will be able to see the system.
+
+2.	As an administrator
+I want to change my password whenever I want.
+So that, I can make sure that my account is secured. 
+Confirmation:
+       • After successful login, user can be able to access the system. 
+       • User can easily maintain and update the profile such as changing personal details and                                                           password.
+
+3.	As an administrator
+I want to update the attendance of the students.
+So that, students can get their proper attendance.
+Confirmation:
+•	I can view the student attendance.
+•	I can update the attendance of the student.
+
+4.	As an administrator
+I want to enroll new students to the course
+So that, all students get their desired course
+Confirmation:
+•	I can view student’s enrollment
+•	I can add students to the desired courses
+
+5.	As an administrator
+I want to add new staff, view new staff.
+So that, campus can have a proper and clean environment.
+Confirmation:
+•	I can add new staff.
+•	I can remove staffs if needed.
+•	I can view staff.
+
+6.	As an administrator
+I want to see applications regarding leave of absence of both students and staff.
+So that, I can give the leave to the students and staff.
+Confirmation:
+•	I can view applications regarding leave of absence of both students and staff.
+•	I can allow the students and staff to get the leave after proper provided information.
+
+7.	As an administrator
+I want to update the payment of the students
+So that, the students can check their current balance
+Confirmation:
+•	I can view the payment of the students
+•	I can update the payment when the students clear their dues.
 
 
- 1. User Authentication
-      •Requirement: There are 3 roles in this project. All 3 roles have to log in with his/her Email with the password. As a new user, he/she has to sign up with his/her Email and password.
-      •	Confirmation:
-      o	Users can log in using their existing credentials or register for a new account.
-      o	Successful login or registration grants access to the software’s features.
 
- 2. Home Page Access
-     •Requirement: Upon authentication, the software should take users to the home page.
-     •Confirmation:
-     o	After signing up, users will see the login page and their user have to give his/her email and password to log in. If the password is correct, he/she directed to the home page where they can begin their journey.
-      o	If the Email or password is incorrect, there will be show a message “Email and password are incorrect!”. And he/she can’t log in. 
+ 1.	As a user
+I want to login to the system with my personal account and password
+So that, no one can enter to my account.
+Confirmation:
+•	User needs to login with their email and password.
+•	If wrong password is entered a notification will be sent.
+•	When the user clicks login the username and password will be verified by the database and then they will be able to use the system.
+2.	As a user
+I want to change my password whenever I want
+So that, I can make sure that my account is secured.
+Confirmation:
+•	After successful login, user can be able to access the system.
+•	User can easily maintain and update the profile such as changing personal details and password.
+3.	As a user
+I want to enroll my courses
+So that, I can select my courses for the upcoming semester.
+Confirmation:
+•	I can enroll to different courses as per my need.
+•	I can also delete courses if I feel like not doing that course for the following semester.
+•	I can view courses that I have selected
+•	I can also select timing of the courses
+4.	As a user
+I want to see my payment due
+So that, I can see how much I need to pay.
+Confirmation:
+•	I can check my dues and payment history.
+•	I can also do online payment.
+5.	As a user
+I want to check my attendance
+So that, I can see how many classes I have missed.
+Confirmation:
+•	I want to check whether my attendance is missed or not.
+•	I want to see my consecutive attendance missing.
+6.	As a staff
+I want to login to the system with my personal account and password
+So that, no one can enter to my account.
+Confirmation:
+•	User needs to login with their email and password.
+•	If wrong password is entered a notification will be sent.
+•	When a staff clicks login the username and password will be verified by the database and then they will be able to use the system.
+7.	As  a staff 
+I want to apply for a leave of absence
+So that, I can get leave for any emergency case.
+Confirmation:
+•	Staff can be able to write a leave of absence to the administrator.
+•	Staff can also delete the leave of absence if necessary.
+8.	As a staff
+I want to take attendace of the students
+So that, in absence of administrator I can update attendance.
+Confirmation:
+•	Staff can update the attendance of the student.
+•	Staff can view the attendance of the student.
+
+
 
 
 ### 3.Dashboard
