@@ -30,18 +30,23 @@ There are 3 roles in this project.
 * Staff
 
 HOD (Head of Department): 
-      •	There will be a dashboard of HOD. 
-      •	Here HOD can see the total summery of his work. 
-      •	He can see total number of students, staffs, courses, and subjects. 
-      •	HOD can add staffs, students, courses, subjects, sessions. 
-      •	Again, can see all students, staffs, courses, subjects. 
-      •	And, also can see the attendances of students. 
-      •	HOD can accept or reject new student. 
-      •	Again, if any student gives any feedback, that can read the HOD.
+  * There will be a dashboard of HOD. 
+  * Here HOD can see the total summery of his work. 
+     *  He can see total number of students, staffs, courses, and subjects. 
+     *  HOD can add staffs, students, courses, subjects, sessions. 
+     *  HOD can add staffs, students, courses, subjects, sessions. 
+      * Again, can see all students, staffs, courses, subjects. 
+     * 	And, also can see the attendances of students. 
+     *HOD can accept or reject new student. 
+      *Again, if any student gives any feedback, that can read the HOD.Again, can see all students, staffs, courses, subjects. 
+     *And, also can see the attendances of students. 
+     *HOD can accept or reject new student. 
+     *Again, if any student gives any feedback, that can read the HOD.
+      
 Student: 
-      •	Can see their attendance, 
-      •	Can see results, and 
-      •	Can give feedback
+     * 	Can see their attendance, 
+     *	Can see results, and 
+     *  Can give feedback
 Staff: 
       •	Staff can take attendance of students.  
       •	Can view/update attendance. 
@@ -247,7 +252,7 @@ The system will be web-based, accessible through modern web browsers on desktop 
 
 
  1. User Authentication
-      •Requirement:There are 3 roles in this project. All 3 roles have to log in with his/her Email with the password. As a new user, he/she has to sign up with his/her Email and password.
+      •Requirement: There are 3 roles in this project. All 3 roles have to log in with his/her Email with the password. As a new user, he/she has to sign up with his/her Email and password.
       •	Confirmation:
       o	Users can log in using their existing credentials or register for a new account.
       o	Successful login or registration grants access to the software’s features.
@@ -261,7 +266,7 @@ The system will be web-based, accessible through modern web browsers on desktop 
 
 ### 3.Dashboard
 •Requirement: 
-User as HOD:After successful log in, HOD will see the dashboard. 
+User as HOD: After successful log-in, HOD will see the dashboard. 
 Confirmation: 
 *Here he/she can see the total number of students, staffs, courses, subjects. 
 *  In Students section, there will be 2 sections. One is “Add Student”, another is “View Student”. Here he or she can add students, and see total students. 
