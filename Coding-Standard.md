@@ -1,6 +1,7 @@
 # Coding Standards: (Python)
 ## Naming Conventions:
-## Variable Name: Variable name must start with a letter or underscore. It contain letters, digits or underscores.
+## Variable Name: 
+Variable name must start with a letter or underscore. It contain letters, digits or underscores.
 
 ## Example:
 * ‘my_variable’
